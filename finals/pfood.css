@@ -5,13 +5,20 @@ body {
     
 }
 
+footer {
+    font-size: smaller;
+}
+
 header {
     font-size: larger;
     font-style: italic;
+    text-align: center;
+    background-color: rgb(94, 40, 14);
 }
 
-h1 {
-    color: rgb(19, 144, 27);
+header h1 {
+    color: rgb(149, 201, 152);
+    margin: 0%;
 }
 
 nav {
@@ -32,11 +39,16 @@ nav a {
 }
 
 .active {
-    color: rgb(240, 237, 227);
+    color: rgb(236, 233, 226);
 }
 
+.samoa {color: rgb(68, 68, 167);}
+.tonga {color: rgb(219, 0, 0);}
+.fiji {color: rgb(16, 160, 160);}
+.nz {color: black;}
+
 nav a:hover {
-    background-color: red ; color:white
+    background-color: rgb(12, 105, 26) ; color:white
 }
 
 .tablediv {
