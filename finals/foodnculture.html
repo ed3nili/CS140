@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food & Culture</title>
+    <link rel="stylesheet" href="pfood.css">
+</head>
+<body>
+    <header><h1>Food & Culture</h1></header>
+    <nav>
+        <a href="pacificfood.html">Home</a>
+        <a href="samoa.html">Samoa</a>
+        <a href="tonga.html">Tonga</a>
+        <a href="fiji.html">Fiji</a>
+        <a href="aotearoa.html">Aotearoa</a>
+        <a href="foodnculture.html" class="active">Food & Culture</a>
+    </nav>
+    <main>
+        <p>Feel free to let us know which dish stands out mosts to you and why!</p>
+<div id="message"></div>
+        <form id="myForm" action="formprocessing.html" method="GET">
+            <fieldset>
+                <legend>PREFERENCE</legend>
+                <div class="form-row">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" name="fullname" id="fullname" placeholder="Full Name">
+                </div>
+                <div class="form-row">
+                    <label for="email">Email</label>
+                    <input type="email" name="email" id="email" value="123@example.com">
+                </div>
+
+                <div class="form-row">
+                    <label for="choice">Preferred Cuisine</label>
+                    <select name="meal" id="choice">
+                        <option value="blank">-------</option>
+                        <option value="Samoa">Samoa</option>
+                        <option value="tonga">Tonga</option>
+                        <option value="Fiji">Fiji</option>
+                        <option value="Aotearoa">Aotearoa</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <label for="comments">Why did you choose it?</label>
+                    <textarea name="comments" id="comments"></textarea>
+                </div>
+                <div class="form-row">
+                    <div class="spacer"></div>
+                    <input type="submit" value="Submit">
+                </div>
+            </fieldset>
+        </form>
+    </main>
+    <footer>
+        <p>&copy;2026 Eden Ili</p>
+    </footer>
+    <script src="form.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: rgb(255, 244, 206);
+    color: rgb(217, 134, 56);
+    
+}
+
+header {
+    font-size: larger;
+    font-style: italic;
+}
+
+h1 {
+    color: rgb(19, 144, 27);
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    background: url(images/tapa.jpg);
+    padding: 30px;
+}
+
+nav a { 
+    color: rgb(134, 86, 59);
+    padding: 5px;
+    text-align: center;
+    background-color:rgb(178, 213, 157);
+    text-decoration: underline;
+    display: block;
+}
+
+.active {
+    color: rgb(240, 237, 227);
+}
+
+nav a:hover {
+    background-color: red ; color:white
+}
+
+.tablediv {
+    overflow-x: auto;
+}
+
+#comparison {
+    border: 3px solid black;
+    border-spacing: 0;
+    border-collapse: collapse;
+}
+
+#comparison th, #comparison td {
+    border: 3px solid black;
+}
+
+caption {
+    caption-side: top;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: larger;}
+
+#comparison thead th {
+     background-color: rgb(255, 0, 0);
+     color: white;
+}
+
+.form-row, .check-row {
+    margin: 10px 0;
+    display: flex;
+    gap: 10px;
+}
+
+.form-row label {
+    width: 150px;
+    text-align: right;
+}
+
+.spacer {
+    width: 150px;
+    text-align: right;
+}
+
+fieldset {
+background-color: rgb(195, 235, 188);
+border: thick double rgb(162, 119, 71);
+box-shadow: 3px 3px 3px rgb(143, 190, 149);
+color: black;
+}
+
+.form-row input:not([type="submit"]) {
+    padding: 5px;
+    background-color: rgb(234, 237, 235);
+}
+
+.form-row input[type="submit"] {
+    padding: 10px;
+    background-color: rgb(51, 133, 79);
+    color: white;
+}
+
+@media ONLY screen AND (max-width: 500px)
+ {
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        padding: 5px;
+        font-size: larger;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .form-row, .check-row 
+    {flex-direction: column;}
+        
+        .form-row label {text-align: left;
+        }
+
+ }
