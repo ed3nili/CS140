@@ -109,6 +109,17 @@ color: black;
     color: white;
 }
 
+.photo {
+    display: flex;
+    justify-content: space-around;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+iframe {
+    max-width: 100%;
+}
+
 @media ONLY screen AND (max-width: 500px)
  {
     nav {
